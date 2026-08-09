@@ -1,0 +1,522 @@
+[
+    {
+        "id": 8,
+        "nombre": "Taller de Pintura al \u00d3leo",
+        "artista": "Carlos Ruiz",
+        "tipo": "taller",
+        "salon": "C",
+        "fecha": "2025-03-18",
+        "cancelado": true,
+        "asistencia": null
+    },
+    {
+        "id": 18,
+        "nombre": "Taller de Cer\u00e1mica",
+        "artista": "Ana L\u00f3pez",
+        "tipo": "taller",
+        "salon": "C",
+        "fecha": "2025-04-05",
+        "cancelado": false,
+        "asistencia": 42
+    },
+    {
+        "id": 41,
+        "nombre": "Concierto de M\u00fasica Andina",
+        "artista": "Los Hijos del Sol",
+        "tipo": "musica",
+        "salon": "A",
+        "fecha": "2025-04-15",
+        "cancelado": false,
+        "asistencia": 175
+    },
+    {
+        "id": 5,
+        "nombre": "Lectura de Poes\u00eda Contempor\u00e1nea",
+        "artista": "Alejandro Mart\u00ednez y Colectivo Literario",
+        "tipo": "lectura",
+        "salon": "C",
+        "fecha": "2025-04-22",
+        "cancelado": false,
+        "asistencia": 45
+    },
+    {
+        "id": 32,
+        "nombre": "Teatro Experimental",
+        "artista": "Grupo Vanguardia",
+        "tipo": "teatro",
+        "salon": "C",
+        "fecha": "2025-04-30",
+        "cancelado": true,
+        "asistencia": null
+    },
+    {
+        "id": 42,
+        "nombre": "Teatro de Marionetas",
+        "artista": "Marionetas Fant\u00e1sticas",
+        "tipo": "teatro",
+        "salon": "C",
+        "fecha": "2025-05-05",
+        "cancelado": false,
+        "asistencia": 50
+    },
+    {
+        "id": 1,
+        "nombre": "Concierto de Jazz",
+        "artista": "The Jazz Collective",
+        "tipo": "musica",
+        "salon": "A",
+        "fecha": "2025-05-10",
+        "cancelado": false,
+        "asistencia": 180
+    },
+    {
+        "id": 33,
+        "nombre": "Taller de Canto",
+        "artista": "Vocal Studio",
+        "tipo": "taller",
+        "salon": "B",
+        "fecha": "2025-05-20",
+        "cancelado": false,
+        "asistencia": 90
+    },
+    {
+        "id": 15,
+        "nombre": "Lectura Dramatizada",
+        "artista": "Grupo Literario Voces",
+        "tipo": "lectura",
+        "salon": "C",
+        "fecha": "2025-05-28",
+        "cancelado": false,
+        "asistencia": 48
+    },
+    {
+        "id": 10,
+        "nombre": "Charla sobre Arte Moderno",
+        "artista": "Dra. Laura Fern\u00e1ndez",
+        "tipo": "charla",
+        "salon": "B",
+        "fecha": "2025-06-01",
+        "cancelado": false,
+        "asistencia": 80
+    },
+    {
+        "id": 2,
+        "nombre": "Obra de Teatro: El \u00daltimo Acto",
+        "artista": "Compa\u00f1\u00eda Teatral Horizonte",
+        "tipo": "teatro",
+        "salon": "B",
+        "fecha": "2025-06-05",
+        "cancelado": false,
+        "asistencia": 95
+    },
+    {
+        "id": 25,
+        "nombre": "Lectura de Cuentos Infantiles",
+        "artista": "Cuentacuentos Felices",
+        "tipo": "lectura",
+        "salon": "C",
+        "fecha": "2025-06-08",
+        "cancelado": false,
+        "asistencia": 50
+    },
+    {
+        "id": 43,
+        "nombre": "Taller de Danza Contempor\u00e1nea",
+        "artista": "Danza Libre",
+        "tipo": "taller",
+        "salon": "B",
+        "fecha": "2025-06-12",
+        "cancelado": false,
+        "asistencia": 85
+    },
+    {
+        "id": 34,
+        "nombre": "Festival de Arte Digital",
+        "artista": "Digital Creators",
+        "tipo": "festival",
+        "salon": "A",
+        "fecha": "2025-06-30",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 19,
+        "nombre": "Festival de Cortometrajes",
+        "artista": "Cortos en Acci\u00f3n",
+        "tipo": "festival",
+        "salon": "A",
+        "fecha": "2025-07-08",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 35,
+        "nombre": "Lectura de Novela Hist\u00f3rica",
+        "artista": "Autor Juan P\u00e9rez",
+        "tipo": "lectura",
+        "salon": "C",
+        "fecha": "2025-07-10",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 50,
+        "nombre": "Presentaci\u00f3n de Podcast en vivo",
+        "artista": "El NPA",
+        "tipo": "charla",
+        "salon": "C",
+        "fecha": "2025-07-10",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 3,
+        "nombre": "Taller de Escritura Creativa",
+        "artista": "Mar\u00eda Gonz\u00e1lez",
+        "tipo": "taller",
+        "salon": "C",
+        "fecha": "2025-07-15",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 11,
+        "nombre": "Concierto de M\u00fasica Cl\u00e1sica",
+        "artista": "Cuarteto de Cuerdas Armon\u00eda",
+        "tipo": "musica",
+        "salon": "A",
+        "fecha": "2025-07-22",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 26,
+        "nombre": "Concierto de Salsa",
+        "artista": "Salsa Caliente",
+        "tipo": "musica",
+        "salon": "B",
+        "fecha": "2025-07-25",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 44,
+        "nombre": "Festival de Poes\u00eda Slam",
+        "artista": "Poetas Urbanos",
+        "tipo": "festival",
+        "salon": "A",
+        "fecha": "2025-07-28",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 45,
+        "nombre": "Lectura de Microficciones",
+        "artista": "Escritores Breves",
+        "tipo": "lectura",
+        "salon": "C",
+        "fecha": "2025-08-10",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 51,
+        "nombre": "Los tequis a Full",
+        "artista": "Los Tequis",
+        "tipo": "musica",
+        "salon": "A",
+        "fecha": "2025-08-11",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 12,
+        "nombre": "Teatro Improvisado",
+        "artista": "Improvisaci\u00f3n Total",
+        "tipo": "teatro",
+        "salon": "C",
+        "fecha": "2025-08-14",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 27,
+        "nombre": "Obra de Teatro: El Misterio del Faro",
+        "artista": "Teatro del Abismo",
+        "tipo": "teatro",
+        "salon": "A",
+        "fecha": "2025-08-15",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 4,
+        "nombre": "Festival de Cine Independiente",
+        "artista": "Cineclub Barrial",
+        "tipo": "festival",
+        "salon": "A",
+        "fecha": "2025-08-20",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 36,
+        "nombre": "Concierto de Tango",
+        "artista": "Tango Passion",
+        "tipo": "musica",
+        "salon": "B",
+        "fecha": "2025-08-28",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 20,
+        "nombre": "Charla sobre Historia Local",
+        "artista": "Prof. Javier M\u00e9ndez",
+        "tipo": "charla",
+        "salon": "B",
+        "fecha": "2025-08-30",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 28,
+        "nombre": "Taller de Origami",
+        "artista": "Origami Art",
+        "tipo": "taller",
+        "salon": "C",
+        "fecha": "2025-09-05",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 6,
+        "nombre": "Concierto de Rock Alternativo",
+        "artista": "Los Invisibles",
+        "tipo": "musica",
+        "salon": "B",
+        "fecha": "2025-09-12",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 21,
+        "nombre": "Concierto de Blues",
+        "artista": "Blues Brothers Tribute",
+        "tipo": "musica",
+        "salon": "A",
+        "fecha": "2025-09-15",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 37,
+        "nombre": "Obra de Teatro: La \u00daltima Cena",
+        "artista": "Teatro Cl\u00e1sico Renovado",
+        "tipo": "teatro",
+        "salon": "A",
+        "fecha": "2025-09-20",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 46,
+        "nombre": "Concierto de Rock Cl\u00e1sico",
+        "artista": "The Vintage Rockers",
+        "tipo": "musica",
+        "salon": "B",
+        "fecha": "2025-09-22",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 13,
+        "nombre": "Taller de Fotograf\u00eda Digital",
+        "artista": "Fot\u00f3grafos del Barrio",
+        "tipo": "taller",
+        "salon": "B",
+        "fecha": "2025-09-30",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 7,
+        "nombre": "Obra Infantil: El Reino de los Sue\u00f1os",
+        "artista": "Teatro para Ni\u00f1os Alegr\u00eda",
+        "tipo": "teatro",
+        "salon": "A",
+        "fecha": "2025-10-05",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 38,
+        "nombre": "Taller de Escultura",
+        "artista": "Escultores del Barrio",
+        "tipo": "taller",
+        "salon": "C",
+        "fecha": "2025-10-15",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 16,
+        "nombre": "Concierto de Folclore",
+        "artista": "Los Cantores de la Tierra",
+        "tipo": "musica",
+        "salon": "B",
+        "fecha": "2025-10-18",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 22,
+        "nombre": "Teatro de Sombras",
+        "artista": "Sombras Misteriosas",
+        "tipo": "teatro",
+        "salon": "C",
+        "fecha": "2025-10-22",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 47,
+        "nombre": "Obra de Teatro: Crimen Perfecto",
+        "artista": "Teatro del Suspenso",
+        "tipo": "teatro",
+        "salon": "A",
+        "fecha": "2025-10-28",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 29,
+        "nombre": "Festival de Stand-Up Comedy",
+        "artista": "Risas Garantizadas",
+        "tipo": "festival",
+        "salon": "A",
+        "fecha": "2025-10-30",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 53,
+        "nombre": "Los Chalchaleron en el Living de mi Casa",
+        "artista": "Los Chalchaleros",
+        "tipo": "musica",
+        "salon": "A",
+        "fecha": "2025-10-30",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 9,
+        "nombre": "Festival de Danza Urbana",
+        "artista": "Urban Dance Crew",
+        "tipo": "festival",
+        "salon": "A",
+        "fecha": "2025-11-08",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 23,
+        "nombre": "Taller de Mosaiquismo",
+        "artista": "Marta Rodr\u00edguez",
+        "tipo": "taller",
+        "salon": "B",
+        "fecha": "2025-11-10",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 30,
+        "nombre": "Charla sobre Medio Ambiente",
+        "artista": "Ecologistas Unidos",
+        "tipo": "charla",
+        "salon": "B",
+        "fecha": "2025-11-12",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 48,
+        "nombre": "Taller de Grabado",
+        "artista": "Taller de Arte Impreso",
+        "tipo": "taller",
+        "salon": "C",
+        "fecha": "2025-11-15",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 39,
+        "nombre": "Festival de Jazz Fusi\u00f3n",
+        "artista": "Jazz Fusion Project",
+        "tipo": "festival",
+        "salon": "A",
+        "fecha": "2025-11-18",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 17,
+        "nombre": "Obra de Teatro: La Casa Vac\u00eda",
+        "artista": "Compa\u00f1\u00eda Teatral Espejo",
+        "tipo": "teatro",
+        "salon": "A",
+        "fecha": "2025-11-25",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 31,
+        "nombre": "Concierto de Reggae",
+        "artista": "Roots Reggae Band",
+        "tipo": "musica",
+        "salon": "A",
+        "fecha": "2025-12-05",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 14,
+        "nombre": "Festival de T\u00edteres Patag\u00f3nico",
+        "artista": "T\u00edteres M\u00e1gicos",
+        "tipo": "festival",
+        "salon": "A",
+        "fecha": "2025-12-10",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 40,
+        "nombre": "Charla sobre Innovaci\u00f3n Tecnol\u00f3gica",
+        "artista": "Ing. Sof\u00eda Ram\u00edrez",
+        "tipo": "charla",
+        "salon": "B",
+        "fecha": "2025-12-12",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 49,
+        "nombre": "Festival de M\u00fasica Indie",
+        "artista": "Los Indies Est\u00e1n Todos Locos",
+        "tipo": "festival",
+        "salon": "A",
+        "fecha": "2025-12-17",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 24,
+        "nombre": "Festival de M\u00fasica Electr\u00f3nica",
+        "artista": "DJ Collective",
+        "tipo": "festival",
+        "salon": "A",
+        "fecha": "2025-12-20",
+        "cancelado": false,
+        "asistencia": null
+    }
+]

@@ -1,0 +1,52 @@
+[
+    {
+        "id": 25,
+        "nombre": "Lectura de Cuentos Infantiles",
+        "artista": "Cuentacuentos Felices",
+        "tipo": "lectura",
+        "salon": "C",
+        "fecha": "2025-06-08",
+        "cancelado": false,
+        "asistencia": 50
+    },
+    {
+        "id": 43,
+        "nombre": "Taller de Danza Contempor\u00e1nea",
+        "artista": "Danza Libre",
+        "tipo": "taller",
+        "salon": "A",
+        "fecha": "2025-06-12",
+        "cancelado": false,
+        "asistencia": 85
+    },
+    {
+        "id": 34,
+        "nombre": "Festival de Arte Digital",
+        "artista": "Digital Creators",
+        "tipo": "festival",
+        "salon": "A",
+        "fecha": "2025-06-30",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 19,
+        "nombre": "Festival de Cortometrajes",
+        "artista": "Cortos en Acci\u00f3n",
+        "tipo": "festival",
+        "salon": "A",
+        "fecha": "2025-07-08",
+        "cancelado": false,
+        "asistencia": null
+    },
+    {
+        "id": 35,
+        "nombre": "Lectura de Novela Hist\u00f3rica",
+        "artista": "Autor Juan P\u00e9rez",
+        "tipo": "lectura",
+        "salon": "C",
+        "fecha": "2025-07-10",
+        "cancelado": false,
+        "asistencia": null
+    }
+]
